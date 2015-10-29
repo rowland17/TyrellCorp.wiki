@@ -13,20 +13,25 @@ Tyrell Corp is dedicated to quality work, contributed to equally by each of its 
 In order to achieve quality work contributed to equally Tyrell Corp. implements the following strategies.
 
 * Emails will be responded to within 24 hours
-* Texts will be responded to within 18 hours
-* Meetings will be at least once a week at 6pm on Monday evenings
-* When developing each member will work on their own branch and push as they go
+* Texts will be responded to within 12 hours
+* Meetings will be at least once a week at 6pm on Wednesday evenings or Thursday at 4pm
+* When developing each member will work on their own branch and push as they go coming prepared to explain their code at the next meeting
 * Tyrell Corp will finish each portion at least a day before the deadline so that we have time to test
 * Our goal as a group will be to receive at least a B on each portion of the project.
 
 ##Roles and Responsibilities 
 * Scott will work as the Version Control Monitor making sure that the master branch is the working version of the site.
 * Scott will also try to set up meeting times other than the 6pm meeting on Mondays
-* Mitchell will work as the Data steward cleaning and organizing the team's data and code, making sure it is up to Tyrell Corp. coding standards
-* Matt Garcia will work as the documentation lead. Matt will likely be the final submitter of each portion of the project making sure that everything is up to par before submitting.
+* Mitchell will work as the Data steward cleaning and organizing the team's data and code, making sure it is up to Tyrell Corp. coding standards. Mitchell will also make sure that we stay within the scope of the project.
+* Matt Garcia will work as the documentation lead and presentation guru. Matt will likely be the final submitter of each portion of the project making sure that everything is up to par before submitting. He will also lead team presentations effectively.
 
 
 ##Protocols
+###Communication Protocol
+* Respond to all forms of communication at a reasonable time
+* Communicate early if you will be late or unable to attend a meeting
+* Let group members know if struggling with a specific task
+
 ###Check-in Protocol
 * Make sure it works on feature branch
 * From the feature branch merge with develop branch
