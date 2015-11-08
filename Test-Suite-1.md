@@ -14,5 +14,7 @@ Precondition: Computer has a working internet browser and has obtained the test 
 
 Steps:
 Open the file index.html on the browser.
+
 Upon loading the page the following should be displayed:
 
+![](https://github.com/rowland17/TyrellCorp/blob/master/mainPicture.JPG)
