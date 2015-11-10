@@ -1,7 +1,7 @@
 ## Setup instruction: 
 * Head over to TyrellCorp’s beautiful repository located at: https://github.com/rowland17/TyrellCorp
 * Download the contents as a zip and extract them where you like.
-* Drop the index.html into your internet browser.
+* Open index.html in your internet browser.
 
 ## Test Case Number: TYR-1-01
 
@@ -19,7 +19,7 @@ Upon loading the page the following should be displayed:
 
 ![](https://github.com/rowland17/TyrellCorp/blob/master/mainPicture.JPG)
 
-Postcondition: The site and graph visualization should be seen as above, with the dataset graph properly displayed in the middle of the page. The graph should have each bar labeled properly with majors. There are two buttons above the dataset graph, one “Switch to the Second Graph!”  is unimplemented, and the other “Library2” links to the library help page as demonstrated in test case TYR-1-02. The title and goal of the site should be visible along with an appropriate background image of the library.
+Postcondition: The site and graph visualization should be seen as above, with the dataset graph properly displayed in the middle of the page. The graph should have each bar labeled with majors. There are two buttons above the dataset graph, one “Switch to the Second Graph!”  is unimplemented, and the other “Library!” links to the library help page as demonstrated in test case TYR-1-02. The title and goal of the site should be visible along with an appropriate background image of the library.
 
 
 
