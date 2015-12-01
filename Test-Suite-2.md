@@ -16,12 +16,13 @@
 User has obtained the webpage and has loaded it into their web browser, following the setup steps. The page is loaded, with the first graph displayed correctly. 
 
 ###Steps:
-1. Load the page. Display should match below.
+* Load the page. Display should match below.
 
 ![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/graph1.JPG)
 
-2. Click the “Switch to the Second Graph!” button.
-3. The secondary graph should be displayed, as shown below.
+* Click the “Switch to the Second Graph!” button.
+
+* The secondary graph should be displayed, as shown below.
 ![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/graph2.JPG)
 
 ### Postcondition:
