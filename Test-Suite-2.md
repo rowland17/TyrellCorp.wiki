@@ -1,5 +1,5 @@
 #TYR-2-01
-## Setup instruction: 
+## Setup I: 
 Head over to TyrellCorp’s beautiful repository located at: https://github.com/rowland17/TyrellCorp
 Download the contents as a zip and extract them where you like.
 Drop the index.html into your internet browser.
@@ -23,5 +23,6 @@ User has obtained the webpage and has loaded it into their web browser, followin
 2. Click the “Switch to the Second Graph!” button.
 3. The secondary graph should be displayed, as shown below.
 ![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/graph2.JPG)
-###Postcondition:
+
+### Postcondition:
 The site and both of the graphs should be seen as above, clicking the toggle button switches between each of these graphs/views. 
