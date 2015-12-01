@@ -15,4 +15,12 @@ TYR-2-01
 User has obtained the webpage and has loaded it into their web browser, following the setup steps. The page is loaded, with the first graph displayed correctly. 
 
 ###Steps:
-Load the page. Display should match below.
+1. Load the page. Display should match below.
+
+![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/graph1.JPG)
+
+2. Click the “Switch to the Second Graph!” button.
+3. The secondary graph should be displayed, as shown below.
+![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/graph1.JPG)
+###Postcondition:
+ The site and both of the graphs should be seen as above, clicking the toggle button switches between each of these graphs/views. 
