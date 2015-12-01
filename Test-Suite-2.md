@@ -1,8 +1,8 @@
 #TYR-2-01
 ## Setup Instructions: 
-Head over to TyrellCorp’s beautiful repository located at: https://github.com/rowland17/TyrellCorp
-Download the contents as a zip and extract them where you like.
-Drop the index.html into your internet browser.
+* Head over to TyrellCorp’s beautiful repository located at: https://github.com/rowland17/TyrellCorp
+* Download the contents as a zip and extract them where you like.
+* Drop the index.html into your internet browser.
 
 
 ## Author: Matthew Garcia
