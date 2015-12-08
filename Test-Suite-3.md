@@ -18,12 +18,12 @@ On hovering, the extra data should be displayed including the number of students
 Computer has a working internet browser and has obtained the test page following the setup steps.
 
 ###Steps:
-1. Open the file index.html on the browser.
-2. Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below.
+* Open the file index.html on the browser.
+* Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below. Confirm that the Students Surveyed is displayed.
 
 ![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/hover.PNG)
 
-3. Click the “Switch to the Second Graph” button and repeat step 2.
+* Click the “Switch to the Second Graph” button and repeat step 2.
  
 ###Postcondition: 
 The when hovering over data from either graph, the hover-box displays data from both the grey and purple bars as well as the number of students surveyed in that major.
