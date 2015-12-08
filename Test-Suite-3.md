@@ -52,7 +52,7 @@ Completed Test 3-00, and have the page open.
 ###Steps:
 1. Open the file index.html on the browser.
 2. Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below.
-3. Hover over Business on the Confidence and Satisfaction Graph. The data  should show like that below. Confirm that the numbers read 2.5, 2.5, 6.
+3. Hover over Business on the Confidence and Satisfaction Graph. The data  should show like that below. Confirm that the numbers read 2.5, 2.5, 40.
 
 ![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/hover.PNG)
       
