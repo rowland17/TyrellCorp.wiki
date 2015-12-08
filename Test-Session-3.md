@@ -36,19 +36,24 @@ The when hovering over data from either graph, the hover-box displays data from 
 
 ##Test Case Number: TYR-3-01
 
-###Author: Scott Rowland
+###Author: 
+Scott Rowland
 
-###Name: “Checking the Data”
+###Name: 
+“Checking the Data”
 
-###Purpose: The data displayed is shown as expected.
+###Purpose: 
+The data displayed is shown as expected.
 
-###Precondition: Completed Test 3-00, and have the page open.
+###Precondition: 
+Completed Test 3-00, and have the page open.
 
 ###Steps:
-1.Open the file index.html on the browser.
-2.Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below.
-3.Hover over Business on the Confidence and Satisfaction Graph. The data  should show like that below. Confirm that the numbers read 2.5, 2.5, 6.
+1. Open the file index.html on the browser.
+2. Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below.
+3. Hover over Business on the Confidence and Satisfaction Graph. The data  should show like that below. Confirm that the numbers read 2.5, 2.5, 6.
 
 
       
-###Postcondition: The when hovering over data from either graph, the hover-box displays the correct  data from both the grey and purple bars as well as the number of students surveyed in that major.
+###Postcondition: 
+The when hovering over data from either graph, the hover-box displays the correct  data from both the grey and purple bars as well as the number of students surveyed in that major.
