@@ -5,13 +5,17 @@ Drop the index.html into your internet browser.
 
 ##Test Case Number: TYR-3-00
 
-###Author: Scott Rowland
+###Author: 
+Scott Rowland
 
-###Name: “Hovering over data”
+###Name: 
+“Hovering over data”
 
-###Purpose: On hovering, the extra data should be displayed including the number of students surveyed.
+###Purpose: 
+On hovering, the extra data should be displayed including the number of students surveyed.
 
-###Precondition: Computer has a working internet browser and has obtained the test page following the setup steps.
+###Precondition: 
+Computer has a working internet browser and has obtained the test page following the setup steps.
 
 ###Steps:
 1. Open the file index.html on the browser.
@@ -20,7 +24,8 @@ Drop the index.html into your internet browser.
 
 3. Click the “Switch to the Second Graph” button and repeat step 2.
  
-###Postcondition: The when hovering over data from either graph, the hover-box displays data from both the grey and purple bars as well as the number of students surveyed in that major.
+###Postcondition: 
+The when hovering over data from either graph, the hover-box displays data from both the grey and purple bars as well as the number of students surveyed in that major.
 
 
 
@@ -40,9 +45,9 @@ Drop the index.html into your internet browser.
 ###Precondition: Completed Test 3-00, and have the page open.
 
 ###Steps:
-Open the file index.html on the browser.
-Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below.
-Hover over Business on the Confidence and Satisfaction Graph. The data  should show like that below. Confirm that the numbers read 2.5, 2.5, 6.
+1.Open the file index.html on the browser.
+2.Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below.
+3.Hover over Business on the Confidence and Satisfaction Graph. The data  should show like that below. Confirm that the numbers read 2.5, 2.5, 6.
 
 
       
