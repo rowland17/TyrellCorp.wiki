@@ -2,6 +2,7 @@
 Head over to TyrellCorp’s beautiful repository located at: https://github.com/rowland17/TyrellCorp
 Download the contents as a zip and extract them where you like.
 Drop the index.html into your internet browser.
+Or follow this link to http://tyrell-corp.herokuapp.com/
 
 ##Test Case Number: TYR-3-00
 
@@ -18,7 +19,7 @@ On hovering, the extra data should be displayed including the number of students
 Computer has a working internet browser and has obtained the test page following the setup steps.
 
 ###Steps:
-* Open the file index.html on the browser.
+* Open the file index.html on the browser or go to http://tyrell-corp.herokuapp.com/
 * Once the graph displays, hover the cursor over one of the datasets. This should create a box of information similar to the one below. Confirm that the Students Surveyed is displayed.
 
 ![](https://github.com/rowland17/TyrellCorp/blob/master/testSessionImages/hover.PNG)
